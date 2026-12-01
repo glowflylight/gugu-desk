@@ -1,0 +1,5 @@
+.DS_Store
+_check.py
+_check_file.py
+_build_preview.py
+_deploy.sh
